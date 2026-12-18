@@ -46,7 +46,7 @@ function initActiveNavCapsule() {
 
   links.forEach((link) => {
     const href = link.getAttribute('href').toLowerCase();
-    
+
     // Check if link matches current page
     if (path.endsWith(href) || (href === 'index.html' && (path.endsWith('/') || path.endsWith('/my-portfolio/')))) {
       link.classList.add('is-active');
@@ -75,7 +75,7 @@ function initTypingAnimation() {
   const roles = [
     'Software Developer',
     'Web Developer',
-    'React & Node.js Engineer',
+    'React & TypeScript Developer',
     'Computer Science Student @ SRU'
   ];
 
