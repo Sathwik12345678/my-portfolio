@@ -1336,6 +1336,33 @@ body {
   margin-bottom: 50px;
 }
 
+.resume-preview {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.resume-preview iframe {
+  display: block;
+  width: 100%;
+  height: min(80vh, 1100px);
+  min-height: 500px;
+  border: 1px solid var(--border-medium);
+  border-radius: 28px;
+  background: #fff;
+  box-shadow: var(--shadow-lux);
+}
+
+.resume-preview p {
+  margin-top: 16px;
+  text-align: center;
+  color: var(--text-muted);
+}
+
+.resume-preview p a {
+  color: var(--accent-slate-light);
+  text-decoration: underline;
+}
+
 .resume-paper-card {
   background: var(--bg-surface);
   border: 1px solid var(--border-medium);
